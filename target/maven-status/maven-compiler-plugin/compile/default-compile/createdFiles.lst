@@ -1,0 +1,8 @@
+com/prices/service/PriceService.class
+com/prices/service/strategy/HighestPrioritySelectionStrategy.class
+com/prices/dto/PriceResponse.class
+com/prices/PricesApplication.class
+com/prices/controller/PriceController.class
+com/prices/model/Price.class
+com/prices/repository/PriceRepository.class
+com/prices/service/strategy/PriceSelectionStrategy.class

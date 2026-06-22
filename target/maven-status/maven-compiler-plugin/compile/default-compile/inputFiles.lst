@@ -1,0 +1,8 @@
+/Users/ramirovargas/workspace/testJava/src/main/java/com/prices/PricesApplication.java
+/Users/ramirovargas/workspace/testJava/src/main/java/com/prices/controller/PriceController.java
+/Users/ramirovargas/workspace/testJava/src/main/java/com/prices/dto/PriceResponse.java
+/Users/ramirovargas/workspace/testJava/src/main/java/com/prices/model/Price.java
+/Users/ramirovargas/workspace/testJava/src/main/java/com/prices/repository/PriceRepository.java
+/Users/ramirovargas/workspace/testJava/src/main/java/com/prices/service/PriceService.java
+/Users/ramirovargas/workspace/testJava/src/main/java/com/prices/service/strategy/HighestPrioritySelectionStrategy.java
+/Users/ramirovargas/workspace/testJava/src/main/java/com/prices/service/strategy/PriceSelectionStrategy.java
