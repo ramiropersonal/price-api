@@ -44,25 +44,7 @@ class HighestPrioritySelectionStrategyTest {
     }
 
     private Price buildPrice(int priority, BigDecimal amount, int priceList) {
-        var p = new Price();
-        setField(p, "priority", priority);
-        setField(p, "price", amount);
-        setField(p, "priceList", priceList);
-        setField(p, "brandId", 1);
-        setField(p, "productId", 35455);
-        setField(p, "startDate", LocalDateTime.now());
-        setField(p, "endDate", LocalDateTime.now().plusHours(1));
-        setField(p, "currency", "EUR");
-        return p;
-    }
-
-    private void setField(Object target, String fieldName, Object value) {
-        try {
-            var field = target.getClass().getDeclaredField(fieldName);
-            field.setAccessible(true);
-            field.set(target, value);
-        } catch (Exception e) {
-            throw new RuntimeException(e);
-        }
+        return new Price(1, LocalDateTime.now(), LocalDateTime.now().plusHours(1),
+                priceList, 35455, priority, amount, "EUR");
     }
 }

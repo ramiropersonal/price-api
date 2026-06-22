@@ -36,6 +36,21 @@ public class Price {
     @Column(name = "CURR", nullable = false, length = 3)
     private String currency;
 
+    protected Price() {}
+
+    public Price(Integer brandId, LocalDateTime startDate, LocalDateTime endDate,
+                 Integer priceList, Integer productId, Integer priority,
+                 BigDecimal price, String currency) {
+        this.brandId = brandId;
+        this.startDate = startDate;
+        this.endDate = endDate;
+        this.priceList = priceList;
+        this.productId = productId;
+        this.priority = priority;
+        this.price = price;
+        this.currency = currency;
+    }
+
     public Long getId() { return id; }
     public Integer getBrandId() { return brandId; }
     public LocalDateTime getStartDate() { return startDate; }

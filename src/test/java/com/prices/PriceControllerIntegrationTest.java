@@ -63,6 +63,13 @@ class PriceControllerIntegrationTest {
         assertThat(response.getBody().price()).isEqualByComparingTo(new BigDecimal("38.95"));
     }
 
+    @Test
+    void test6_dateOutOfAllRanges_returns404() {
+        ResponseEntity<PriceResponse> response = query("2019-01-01T00:00:00");
+
+        assertThat(response.getStatusCode()).isEqualTo(HttpStatus.NOT_FOUND);
+    }
+
     private ResponseEntity<PriceResponse> query(String date) {
         String url = "/prices?brandId=1&productId=35455&date=" + date;
         return restTemplate.getForEntity(url, PriceResponse.class);
